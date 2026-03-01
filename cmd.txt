@@ -1,0 +1,3 @@
+se ejecuta el cmd en administrador se copia los siguientes codigos
+cd C:\Users\sergi\Desktop\microsoft office 2024
+setup /configure configuration.xml
